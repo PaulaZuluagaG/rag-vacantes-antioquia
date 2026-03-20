@@ -5,13 +5,12 @@ Proyecto de taller que implementa un flujo **RAG** (retrieval-augmented generati
 ## Requisitos
 
 - Python **3.12**
-- [Pipenv](https://pipenv.pypa.io/)
 - Cuenta en [Google AI Studio](https://aistudio.google.com/) (API key para Gemini)
 
 ## Instalación
 
 ```bash
-cd test_taller
+cd rag-vacantes-antioquia
 pipenv install
 ```
 
@@ -19,13 +18,7 @@ La primera ejecución puede descargar el modelo de embeddings `intfloat/multilin
 
 ## Configuración
 
-1. Copia el ejemplo de variables de entorno:
-
-   ```bash
-   cp .env.example .env
-   ```
-
-2. Edita `.env` y define tu clave:
+1. Edita `.env` y define tu clave:
 
    ```env
    GOOGLE_API_KEY=tu_clave_aqui
@@ -62,7 +55,3 @@ Versiones concretas: ver `Pipfile`.
 ## Aviso
 
 Las respuestas del modelo son **orientativas**. Para decisiones oficiales, consulta siempre la fuente primaria del documento y los canales del organismo correspondiente.
-
-## Licencia
-
-Especifica aquí la licencia del repositorio si la publicas (por ejemplo MIT o Apache-2.0).
